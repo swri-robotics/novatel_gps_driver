@@ -2,6 +2,11 @@
 Changelog for package novatel_oem628
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Shut down ROS at the end of novatel_gps_tests (`#164 <https://github.com/swri-robotics/novatel_gps_driver/issues/164>`_)
+* Contributors: David Anthony
+
 5.1.0 (2026-10-30)
 ------------------
 * Include cmath for M_PI constant (`#161 <https://github.com/swri-robotics/novatel_gps_driver/issues/161>`_)
