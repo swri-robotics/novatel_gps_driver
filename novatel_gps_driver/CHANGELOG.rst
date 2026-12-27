@@ -2,8 +2,8 @@
 Changelog for package novatel_oem628
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+5.1.1 (2026-12-27)
+------------------
 * Shut down ROS at the end of novatel_gps_tests (`#164 <https://github.com/swri-robotics/novatel_gps_driver/issues/164>`_)
 * Contributors: David Anthony
 
