@@ -60,7 +60,7 @@ set(MSG_FILES
 # only apply it where the old name genuinely cannot be built.
 #
 # Gate on rosidl rather than ROS_DISTRO so source builds and future distros sort
-# themselves out: Rolling is 5.3.x, Lyrical 5.2.x, Kilted/Jazzy/Humble older.
+# themselves out: Rolling is 5.3.x, Lyrical 5.2.x, Jazzy/Humble older.
 if(NOT rosidl_cmake_VERSION)
   message(FATAL_ERROR
     "rosidl_cmake_VERSION is not set; cannot determine whether to build "
